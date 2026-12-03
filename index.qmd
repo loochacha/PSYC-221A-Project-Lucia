@@ -5,10 +5,11 @@ format:
   html:
     toc: true
     code-fold: true
-    embed-resource: true
+    embed-resources: true
 execute:
   echo: true
 ---
+
 
 ```{r}
 #| label: load-data
@@ -48,6 +49,10 @@ by(h1_data$collect_avg, h1_data$cot_class, summary)
 ```
 
 ### Graph
+
+###JK: Match the two figure references to Quarto figure labels. ###
+# Use @fig-collectivism for the H1 reference. For H2, change both the chunk label and the paragraph reference to fig-love / @fig-love.
+###  End of comment ###
 
 @fig_collectivism shows the distribution of points by self-reported social class. The half-violin shows the shape of the distribution, the box summarizes the median and quartiles, and the dots represent individual responses.
 
@@ -116,5 +121,9 @@ ggplot(data = h2_data,
 r <- cor(h2_data$gen_eq_avg, h2_data$love_avg, use = "complete.obs")
 round(r, 2)
 ```
+
+###JK: Describe the H2 association correctly ###
+# r is about +0.02, a very small positive association between gender-equality attitudes and overall romantic love.
+###  End of comment ###
 
 The correlation was `{r} round(r, 2)`, indicating a weak negative association. Respondents who reported more confidence in finding a new partner tended to report lower commitment.
